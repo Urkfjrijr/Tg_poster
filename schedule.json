@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "morning-text",
+      "type": "text",
+      "send_at": "2026-12-08T09:00:00+05:30",
+      "text": "<b>Good morning traders!</b>\nAaj ka market plan 👇",
+      "parse_mode": "HTML"
+    },
+    {
+      "id": "chart-image",
+      "type": "image",
+      "send_at": "2026-12-08T12:30:00",
+      "file": "media/eurusd_chart.jpg",
+      "caption": "EUR/USD setup for today"
+    },
+    {
+      "id": "podcast-audio",
+      "type": "audio",
+      "send_at": "2026-12-08T18:00:00",
+      "file": "media/lesson1.mp3",
+      "caption": "Lesson 1: Risk management",
+      "title": "Lesson 1",
+      "performer": "Vikku"
+    },
+    {
+      "id": "voice-note",
+      "type": "voice",
+      "send_at": "2026-12-08T20:00:00",
+      "file": "media/note.ogg",
+      "silent": true
+    }
+  ]
+}
